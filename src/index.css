@@ -1,0 +1,150 @@
+/*
+  Ready-made styles. You don't need to write any CSS.
+  Available classes:
+    .app            page container (already used in App.jsx)
+    .step-title     heading for each step
+    .field          wrapper around one label + input + error
+    .field-label    label text
+    .field-input    any input (text, email, date, password)
+    .field-input.has-error   input with a validation error
+    .field-error    error message under an input
+    .actions        row of buttons
+    .button         any button
+    .button.secondary   less prominent button (e.g. Back)
+    .success        success screen wrapper
+    .success-list   list of submitted details (use <dl>, <dt>, <dd>)
+*/
+
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2328;
+  background-color: #f6f7f9;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 28rem;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border: 1px solid #d8dde3;
+  border-radius: 8px;
+}
+
+.step-title {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin-bottom: 1.25rem;
+}
+
+.field-label {
+  font-weight: 500;
+}
+
+.field-input {
+  font: inherit;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #b6bec8;
+  border-radius: 6px;
+  background: #ffffff;
+  color: inherit;
+}
+
+.field-input:focus {
+  outline: 2px solid #1f6feb;
+  outline-offset: 1px;
+  border-color: #1f6feb;
+}
+
+.field-input.has-error {
+  border-color: #c62828;
+}
+
+.field-error {
+  margin: 0;
+  color: #c62828;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.actions .button:only-child {
+  margin-left: auto;
+}
+
+.button {
+  font: inherit;
+  font-weight: 500;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid #1f6feb;
+  border-radius: 6px;
+  background: #1f6feb;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #1a5fcc;
+}
+
+.button:focus-visible {
+  outline: 2px solid #1f6feb;
+  outline-offset: 2px;
+}
+
+.button.secondary {
+  background: #ffffff;
+  color: #1f6feb;
+}
+
+.button.secondary:hover {
+  background: #eef4ff;
+}
+
+.success-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+}
+
+.success-list dt {
+  font-weight: 500;
+}
+
+.success-list dd {
+  margin: 0;
+  word-break: break-word;
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin: 0;
+    min-height: 100vh;
+    border: none;
+    border-radius: 0;
+    padding: 1.5rem;
+  }
+}
